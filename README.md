@@ -67,6 +67,7 @@ WhatsApp isn't just for chatting anymore — it's now a thriving ecosystem for l
 | SQL for Data Analysis | [Join](https://whatsapp.com/channel/0029VanC5rODzgT6TiTGoa1v) |
 | Power BI Resources | [Join](https://whatsapp.com/channel/0029Vai1xKf1dAvuk6s1v22c) |
 | Excel for Data Analysts | [Join](https://whatsapp.com/channel/0029VaifY548qIzv0u1AHz3i) |
+| The Silicon Report — Daily 09:00 EST empirical AI hardware, GPU benchmarks, Local LLM VRAM sizing, and semiconductor teardowns. | [Join](https://whatsapp.com/channel/0029Vb9e2mw7j6fzW4dB6B0U) |
 
 ---
 
