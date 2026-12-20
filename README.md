@@ -67,6 +67,8 @@ WhatsApp isn't just for chatting anymore — it's now a thriving ecosystem for l
 | SQL for Data Analysis | [Join](https://whatsapp.com/channel/0029VanC5rODzgT6TiTGoa1v) |
 | Power BI Resources | [Join](https://whatsapp.com/channel/0029Vai1xKf1dAvuk6s1v22c) |
 | Excel for Data Analysts | [Join](https://whatsapp.com/channel/0029VaifY548qIzv0u1AHz3i) |
+Web Development| [Join](https://chat.whatsapp.com/Ko72I9h4pAHElppaTaUozu?s=cl&p=a&iam=2) |
+
 
 ---
 
@@ -91,6 +93,8 @@ WhatsApp isn't just for chatting anymore — it's now a thriving ecosystem for l
 | Jobs & Internships                  | [Join](https://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226)                   |
 | Job Interview Prep                 | [Join](https://whatsapp.com/channel/0029Vb5hJAG11ulYHssrVW17)                   |
 
+Daily Hackathon and Job Opportunities 
+[Join](https://chat.whatsapp.com/F5mC1bKhnSm5zYZOq8npEi?s=cl&p=a&iam=2)
 ---
 
 ## 🎓 Courses & Certifications
